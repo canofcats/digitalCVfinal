@@ -1,0 +1,125 @@
+/* styling for DigitalCV */
+
+body {
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  line-height: 2;
+  color: hsl(49, 82%, 51%);
+  background-color: hsl(229, 49%, 43%);
+  border: 3px solid hsl(49, 82%, 51%);
+  margin: 2rem;
+  padding: 2rem;
+}
+
+/* styling for h1*/
+h1 {
+  font-family: Georgia, monospace;
+  font-size: 2.5rem;
+  text-align: center;
+  text-shadow: 5px 5px 8px hsl(49, 82%, 51%);
+  border-top: 2px ridge hsl(49, 82%, 51%);
+  display: flex;
+}
+
+/* styling for h2 */
+h2 {
+  font-family: Georgia, monospace;
+  font-weight: 800;
+}
+
+/* styling for h3*/
+h3 {
+  font-family: Georgia, monospace;
+  font-weight: 400;
+}
+
+/* styling for p*/
+
+p {
+  font-size: 1rem;
+}
+
+/*styling for p1*/
+
+p1 {
+  font-size: 20px;
+}
+
+/* styling for a */
+
+a {
+  text-align: center;
+  text-decoration: none;
+  color: hsl(86, 72%, 55%);
+}
+
+/* styling for tables */
+
+table {
+  font-size: 1rem;
+  border-collapse: collapse;
+  border-spacing: 10px;
+}
+
+/*styling for form */
+form {
+  font-size: 1rem;
+  width: 20rem;
+}
+
+/* styling for footer */
+footer {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: 4rem 0;
+  border-top: 2px hsl(49, 82%, 51%);
+  border-top: 2px ridge hsl(49, 82%, 51%);
+}
+
+/*styling for section3 education */
+
+section3 {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  border-top: 2px ridge hsl(49, 82%, 51%);
+  border-bottom: 2px ridge hsl(49, 82%, 51%);
+}
+
+/* styling for section4 technologies */
+
+section4 {
+  display: flex;
+  justify-content: space-around;
+  border-top: 2px ridge hsl(49, 82%, 51%);
+  border-bottom: 2px ridge hsl(49, 82%, 51%);
+}
+
+/* form stylings */
+
+form input,
+form textarea,
+form select {
+  padding: 0.1rem 0.2rem;
+  color: hsl(49, 82%, 51%);
+  border: 2px solid hsl(49, 82%, 51%);
+  background-color: hsl(229, 49%, 43%);
+}
+
+img {
+  display: flex;
+  align-self: flex-start;
+}
+
+/*section1 stylings*/
+
+section1 {
+  display: flex;
+  justify-content: space-around;
+}
+
+th,
+td {
+  border: 1px solid hsl(49, 82%, 51%);
+}
